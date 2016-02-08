@@ -2,7 +2,7 @@ The following software packages come pre-installed in the LaraEdit container:
 
 | Complete | Package Name | Version |
 |----------|--------------|---------|
-| - [ ]    | Nginx        | UNKNOWN |
+| -[ ]    | Nginx        | UNKNOWN |
 
 
 nginx
