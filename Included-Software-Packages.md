@@ -4,12 +4,12 @@ The following software packages come pre-installed in the LaraEdit container:
 |--------------|---------|---------------------|----------------------|
 | MySQL        | UNKNOWN | :-1:       | Not Configured       |
 | Nginx        | UNKNOWN | :+1:            | Not Configured       |
-| PHP          | 7.0     | COMPLETE            | Not Configured       |
+| PHP          | 7.0     | :x: :white_check_mark:           | Not Configured       |
 
 
 
 php-fpm
-php-cli
+php-cl
 nodejs
 redis
 
