@@ -9,3 +9,8 @@ The following software packages come pre-installed in the LaraEdit container:
 | Redis        | UNKNOWN | :heavy_multiplication_x: | :heavy_multiplication_x: |
 | Lets Encrypt | UNKNOWN | :heavy_multiplication_x: | :heavy_multiplication_x: |
 | Supervisord  | UNKNOWN | :heavy_check_mark: | :heavy_multiplication_x: |
+| HHVM         | UNKNOWN | :heavy_multiplication_x: | :heavy_multiplication_x: |
+| SQLite       | UNKNOWN | :heavy_multiplication_x: | :heavy_multiplication_x: |
+| PostgreSQL   | UNKNOWN | :heavy_multiplication_x: | :heavy_multiplication_x: |
+| Blackfire    | UNKNOWN | :heavy_multiplication_x: | :heavy_multiplication_x: |
+| Beanstalkd   | UNKNOWN | :heavy_multiplication_x: | :heavy_multiplication_x: |
