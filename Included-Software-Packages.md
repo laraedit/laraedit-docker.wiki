@@ -1,7 +1,7 @@
 The following software packages come pre-installed in the LaraEdit container:
 
-| Package Name | Version | Installation Status | Configuration Status |
-|--------------|---------| :--------------------: |----------------------|
+| Package Name | Version | Installed | Configured |
+|--------------| :-----: | :-------: | :--------: |
 | MySQL        | UNKNOWN | :x: | :x: |
 | Nginx        | UNKNOWN | :+1: | :x: |
 | PHP          | 7.0     | :+1: | :x: |
