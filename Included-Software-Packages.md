@@ -5,6 +5,9 @@ The following software packages come pre-installed in the LaraEdit container:
 | -[ ]    | Nginx        | UNKNOWN |
 
 
+-[x] test
+-[ ] test
+
 nginx
 php
 php-fpm
