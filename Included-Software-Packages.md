@@ -1,19 +1,15 @@
 The following software packages come pre-installed in the LaraEdit container:
 
-| Complete | Package Name | Version |
-|----------|--------------|---------|
-| * [ ]    | Nginx        | UNKNOWN |
+| Package Name | Version | Installation Status | Configuration Status |
+|--------------|---------|---------------------|----------------------|
+| MySQL        | UNKNOWN | Not Installed       | Not Configured       |
+| Nginx        | UNKNOWN | COMPLETE            | Not Configured       |
+| PHP          | 7.0     | COMPLETE            | Not Configured       |
 
-* [x] test
-* [ ] test
-- [x] test
-- [ ] test
 
-nginx
-php
+
 php-fpm
 php-cli
-mysql
 nodejs
 redis
 
